@@ -1,10 +1,10 @@
 # LRU / LFU Cache Library
-[![CI](https://github.com/ananyasaras/lfu-lru-cache/actions/workflows/ci.yml/badge.svg)](https://github.com/ananyasaras/lfu-lru-cache/actions/workflows/ci.yml)
+
 Thread-safe, O(1) LRU and LFU cache implementations in pure Python — no
 dependencies. Built to demonstrate the data structures interviewers
 actually ask about (hash map + doubly linked list, frequency buckets) and
 the concurrency handling real systems need around them.
-
+[![CI](https://github.com/ananyasaras/lfu-lru-cache/actions/workflows/ci.yml/badge.svg)](https://github.com/ananyasaras/lfu-lru-cache/actions/workflows/ci.yml)
 ## Why both, and why they're different problems
 
 - **LRU** needs O(1) access to "the most/least recently touched item."
